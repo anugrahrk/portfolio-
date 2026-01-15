@@ -1,0 +1,43 @@
+{
+    "name": "Anugrah RK",
+    "title": "Full Stack Developer",
+    "bio": "I’m a dedicated full stack developer with a strong focus on the MERN stack — MongoDB, Express.js, React, Node.js and Next.js. I enjoy building end-to-end web applications that are fast, scalable, and user-friendly.\nMy approach combines clean code, thoughtful UI/UX, and efficient backend logic to create seamless experiences. Whether it's developing RESTful APIs, managing application state, or crafting responsive interfaces, I love working across the stack to bring ideas to life.\nI’m actively looking for opportunities where I can apply my skills, learn from real-world challenges, and contribute to impactful products as part of a collaborative team.",
+    "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Prisma",
+        "PostgreSQL",
+        "Next.js",
+        "AWS",
+        "Docker",
+        "nginx",
+        "github actions",
+        "JWT",
+        "web-socket"
+
+    ],
+    "social_links": {
+        "github": "https://github.com/anugrahrk",
+        "linkedin": "https://www.linkedin.com/in/anugrahrk/",
+        "X": "https://x.com/rk_anugrah"
+    },
+    "contact_info": {
+        "email": "anugrahrk@icloud.com",
+        "phone": "+918075597891"
+    },
+    "resume_url": "/resume.pdf",
+    "commands_help": {
+        "help": "List all available commands",
+        "whoami": "Display summary profile",
+        "about": "Display detailed biography",
+        "skills": "List technical skills",
+        "projects": "List all projects",
+        "contact": "Display contact information",
+        "resume": "Download my resume",
+        "clear": "Clear the terminal screen",
+        "repo": "View source code",
+        "banner": "Display the welcome banner"
+    }
+}

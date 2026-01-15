@@ -1,0 +1,38 @@
+[
+   
+    {
+        "id": "1",
+        "title": "CMS",
+        "description": "Built a headless CMS using Notion SDK and Server-Side Rendering (SSR) to deliver real-time, SEO-friendly content with a 90+ Lighthouse performance score",
+        "tech_stack": [
+             "Next.js", "Notion SDK", "NextAuth", "Google OAuth", "Tailwind"
+        ],
+        "link": "https://github.com/anugrahrk/notes.techwingsys",
+        "date": "2025-12-25"
+    },
+     {
+        "id": "2",
+        "title": "Pay Wallet",
+        "description": "Developed a secure digital wallet system for fund transfers and transaction tracking.",
+        "tech_stack": [
+            "Next.js",
+            "TailwindCSS",
+            "turbo-repo",
+            "webhooks",
+            "docker",
+            "github"
+        ],
+        "link": "https://github.com/anugrahrk/Paytm",
+        "date": "2025-12-01"
+    },
+    {
+        "id": "3",
+        "title": "PMS",
+        "description": "Developed a full-featured project/task management app with Admin and User module.",
+        "tech_stack": [
+            "React", "MongoDB", "Express", "Node.js", "REST Api", "Tailwind CSS"
+        ],
+        "link": "https://github.com/anugrahrk/TeamAxis-backend",
+        "date": "2025-10-30"
+    }
+]
